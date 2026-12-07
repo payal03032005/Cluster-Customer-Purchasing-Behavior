@@ -1,0 +1,5 @@
+Cluster,Segment,Customer_Count,Average_Total_Spend,Customer_Percentage
+0,Electronics Focused (Cluster 0),76,3618.46447368421,25.33
+1,Groceries Focused (Cluster 1),92,3276.7673913043477,30.67
+2,Fashion Focused (Cluster 2),75,3649.8958666666663,25.0
+3,Electronics Focused (Cluster 3),57,4426.694385964912,19.0
